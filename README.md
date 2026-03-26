@@ -1,6 +1,6 @@
-# JSON Validator
+# JSON-Validator
 
-一个简单的 JSON 格式检查工具。
+检查 json 代码脚本
 
 ## 功能
 
